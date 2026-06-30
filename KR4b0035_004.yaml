@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0035/chant/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附録皇太子上巳日詩皇太子上巳日詩玉衡連極招搖指辰太昊司方句芒御春書鈔百五十五詩詩八珍代羞六飯迭舉書鈔百四十二長至詩長至詩渾儀賦四氣玉衡運招搖靈晷修期夕日南始今朝御覽二十八詩詩尺璧信易遺寸晷難可踰成名非我事所玩琴與書初學記一鸞鳥棲堂廡不若翔廖廓初學記二十四御覽百七十六
+  hash: sha256:17110f4f3fc617c3868e6f15137fb3ef61ef792553374f40b2f8930ffa00d421
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0035_CHANT_004-1a.1-h}
+metadata:
+  title: 潘尼集四卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0035.xml
+hash: sha256:c0d8d9603df9edc1cb11bb0f193d6d9adcb7797dda813ca60e7cbfcd2863cfbf

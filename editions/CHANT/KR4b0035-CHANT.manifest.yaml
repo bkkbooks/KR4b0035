@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR4b0035/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4b0035/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 潘尼集四卷
+  identifiers:
+    krp: KR4b0035
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0035.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0035_001-CHANT.yaml, hash: 'sha256:185736dc542862db769c804c4df06b555397ac8a6dd83f202f7eff1df29eb205'}
+  - {seq: 2, filename: KR4b0035_002-CHANT.yaml, hash: 'sha256:5ca808e3f24e90177593c1fef2aa194dd0a3a45f5207eee4f41a3fd56038845e'}
+  - {seq: 3, filename: KR4b0035_003-CHANT.yaml, hash: 'sha256:681055e82e485e6f6a1276c61c7701950f6ac4a613228a96d68a73587e39c13b'}
+  - {seq: 4, filename: KR4b0035_004-CHANT.yaml, hash: 'sha256:2806f68a0eabea63f700cce2d3e7a7194a25777ed24ff0c45927c6738d80cf09'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0035_001-CHANT.markers.yaml, hash: 'sha256:b64098aab301dff420cbfd54e11707c47237265b98462486e6dfc8f15e88fa1b'}
+  - {seq: 2, role: markers, filename: assets/KR4b0035_002-CHANT.markers.yaml, hash: 'sha256:799f162a062b6540bdf1935daf25d04a9722efc69f6938122913dea8c8ed5715'}
+  - {seq: 3, role: markers, filename: assets/KR4b0035_003-CHANT.markers.yaml, hash: 'sha256:ef0cc072be9edbf9a19c4f852a2b8574ce3d4215d647c7e926f661e294ce05a9'}
+  - {seq: 4, role: markers, filename: assets/KR4b0035_004-CHANT.markers.yaml, hash: 'sha256:c863567f59f99ab64543dd668225e583646b8e779aa6dd6a25ffe69b9e00422d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0035_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2668
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0035_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4053
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0035_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 2920
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4b0035_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 133
+  label: 附錄
+  type: section
+  level: 1
+hash: sha256:cbba2662f09a04b41fa00284177190b10040a15a8b8aaa90a08908b7295d2a60
