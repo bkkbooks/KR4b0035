@@ -3,6 +3,7 @@ seq: 4
 markers:
   front: []
   body:
+  - {type: substitution, offset: 1, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: xml-element, offset: 2, content: '', id: KR4b0035_CHANT_004-bkkxmlele1, name: p, role: open}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0035_CHANT_004-1a.1}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0035_CHANT_004-1a.2}
@@ -74,6 +75,7 @@ markers:
   - {type: 'tls:seg', offset: 65, content: '', id: KR4b0035_CHANT_004-3a.6}
   - {type: punctuation, offset: 70, content: 。, id: KR4b0035_CHANT_004-bkkpn30}
   - {type: 'tls:seg', offset: 70, content: '', id: KR4b0035_CHANT_004-3a.7}
+  - {type: substitution, offset: 72, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16957}}
   - {type: punctuation, offset: 75, content: ，, id: KR4b0035_CHANT_004-bkkpn31}
   - {type: 'tls:seg', offset: 75, content: '', id: KR4b0035_CHANT_004-3a.8}
   - {type: punctuation, offset: 80, content: 。, id: KR4b0035_CHANT_004-bkkpn32}
@@ -106,6 +108,7 @@ markers:
   - {type: 'tls:seg', offset: 97, content: '', id: KR4b0035_CHANT_004-4a.7}
   - {type: punctuation, offset: 102, content: ，, id: KR4b0035_CHANT_004-bkkpn45}
   - {type: 'tls:seg', offset: 102, content: '', id: KR4b0035_CHANT_004-4a.8}
+  - {type: substitution, offset: 103, original: 翫, replacement: 玩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16631}}
   - {type: punctuation, offset: 107, content: 。, id: KR4b0035_CHANT_004-bkkpn46}
   - {type: xml-element, offset: 107, content: '', id: KR4b0035_CHANT_004-bkkxmlele30, name: p, role: close}
   - {type: xml-element, offset: 107, content: '', id: KR4b0035_CHANT_004-bkkxmlele31, name: p, role: open}
@@ -134,4 +137,4 @@ markers:
   - {type: punctuation, offset: 133, content: 。, id: KR4b0035_CHANT_004-bkkpn59}
   - {type: xml-element, offset: 133, content: '', id: KR4b0035_CHANT_004-bkkxmlele36, name: p, role: close}
   back: []
-hash: sha256:1b138a1d5f91c5cc5940ed811b8a219e354d3d822e0b573f5769fef1c3911975
+hash: sha256:5c911ed0b927586ac63ea167ac3ab74dfdd5f8a2055a085b5752f9ea2ffab254
